@@ -1,0 +1,6 @@
+{
+  "name": "AURELIA AI — Jewellery Shop Management",
+  "description": "Intelligent jewellery design discovery, inventory management, transparent price estimation, and AI-powered business intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
